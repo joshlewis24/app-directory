@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic T-Shirt",
+      "price": 499,
+      "category": "Clothing",
+      "rating": 4.2,
+      "description": "Comfortable cotton t-shirt perfect for everyday wear"
+    },
+    {
+      "id": "2",
+      "name": "Running Sneakers",
+      "price": 2999,
+      "category": "Footwear",
+      "rating": 4.5,
+      "description": "High-performance running shoes with excellent cushioning"
+    },
+    {
+      "id": "3",
+      "name": "Wireless Headphones",
+      "price": 3999,
+      "category": "Electronics",
+      "rating": 4.7,
+      "description": "Premium wireless headphones with noise cancellation"
+    },
+    {
+      "id": "4",
+      "name": "Denim Jeans",
+      "price": 1299,
+      "category": "Clothing",
+      "rating": 4.1,
+      "description": "Classic denim jeans with a modern fit"
+    },
+    {
+      "id": "5",
+      "name": "Smartphone",
+      "price": 24999,
+      "category": "Electronics",
+      "rating": 4.6,
+      "description": "Latest smartphone with advanced camera features"
+    },
+    {
+      "id": "6",
+      "name": "Leather Boots",
+      "price": 4599,
+      "category": "Footwear",
+      "rating": 4.3,
+      "description": "Durable leather boots for all weather conditions"
+    },
+    {
+      "id": "7",
+      "name": "Backpack",
+      "price": 899,
+      "category": "Accessories",
+      "rating": 4.4,
+      "description": "Spacious backpack for work and travel"
+    },
+    {
+      "id": "8",
+      "name": "Watch",
+      "price": 5999,
+      "category": "Accessories",
+      "rating": 4.8,
+      "description": "Elegant watch with premium materials"
+    },
+    {
+      "id": "9",
+      "name": "Hoodie",
+      "price": 1799,
+      "category": "Clothing",
+      "rating": 4,
+      "description": "Cozy hoodie for cold weather"
+    },
+    {
+      "id": "10",
+      "name": "Laptop",
+      "price": 49999,
+      "category": "Electronics",
+      "rating": 4.9,
+      "description": "High-performance laptop for professionals"
+    }
+  ],
+  "cart": []
+}
